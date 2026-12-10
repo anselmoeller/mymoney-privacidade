@@ -1,135 +1,204 @@
-<!-- pf-windows-20261124:start -->
-## Kebijakan privasi — Android dan Windows
+# Kebijakan privasi — Paz Financeira 2.0.0
 
-**Tambahan Windows: 24 November 2026**
+Revisi: 10 Desember 2026
 
-Kebijakan ini mencakup edisi Android dan Windows yang dikembangkan oleh Anselmo Eller. Bagian asli di bawah menjelaskan Android (Ketenangan Finansial); tambahan ini menjelaskan praktik khusus Windows (Kedamaian Finansial). Edisi Windows sedang dipersiapkan untuk Microsoft Store dan belum dirilis untuk umum. Informasi lisensi menjelaskan integrasi yang direncanakan dan akan ditinjau sebelum peluncuran.
+## Sinkronisasi lokal
 
-### Data dan keamanan lokal
+Sinkronisasi Pro sukarela menghubungkan Android (10 atau lebih baru) dan Windows yang diotorisasi pada jaringan privat yang sama. Windows menjadi host. Pemasangan memproses kredensial, ID tautan dan basis data, IP dan port lokal, sidik jari sertifikat, hash, status pertukaran dan konflik; TLS 1.3 memverifikasi sertifikat pasangan. Catatan keuangan, catatan pribadi, tugas dan rekaman kompatibel dapat ditransfer sesuai kemampuan, izin, berkas tersedia dan batas ukuran. Otomatisasi bergantung pada keadaan dan ketersediaan aplikasi. Tidak memakai server sinkronisasi pengembang. Pencabutan tautan menghentikan pertukaran berikutnya, bukan menghapus salinan yang diterima. PIN dan lisensi Pro tidak disinkronkan. Simpan cadangan terpisah.
 
-Windows dapat menyimpan pengeluaran, pemasukan, tugas, pengingat, catatan, jurnal, target tabungan, kuitansi, audio, teks hasil pengenalan, dan preferensi. Basis data terstruktur dienkripsi secara lokal dengan AES-256-GCM; kunci dilindungi penyimpanan aman Windows (Electron safeStorage/DPAPI). PIN akses opsional terdiri dari 8–16 angka. Tidak ada akun daring pengembang atau sinkronisasi catatan otomatis. Perlindungan bergantung pada perangkat dan tidak menghilangkan semua risiko. Biometrik Windows Hello belum tersedia.
+## Perencanaan keluarga dan impor
 
-### Mikrofon, dikte dan OCR
+Alat Pro memproses data secara lokal untuk rencana belanja, perkiraan, evaluasi anggaran, langganan, pencatatan cepat, anggaran keluarga dan pelunasan utang. Impor membaca berkas OFX, QFX, CSV dan XLSX kompatibel yang dipilih pengguna, yang dapat berisi tanggal, nominal, deskripsi dan ID transaksi; tinjau sebelum menyimpan, tanpa kredensial bank. Anggaran keluarga dapat menyimpan nama atau nama panggilan, pemasukan, kontribusi, pengeluaran dan target serta membagikan ringkasan terenkripsi hanya-baca dengan kunci terpisah. Ini bukan akun keluarga daring. Tinjau isi dan bagikan kunci secara terpisah; penerima dapat menyimpan salinan yang tidak dapat dicabut dari jarak jauh. Perkiraan tidak menjamin hasil.
 
-Mikrofon digunakan saat Anda meminta perekaman. Transkripsi bawaan mencoba memakai pengenal suara lokal Windows yang kompatibel dengan bahasa; ketersediaan bergantung pada izin, komponen terpasang dan format audio. Jika Anda menggunakan pengetikan suara Windows (Win + H), layanan suara Windows dapat memproses informasi secara daring sesuai pengaturan Anda. OCR menggunakan berkas yang Anda pilih dan alat lokal yang kompatibel. Rekaman tidak dikirim otomatis ke pengembang untuk ditranskripsi. Untuk transkripsi, aplikasi membuat berkas WAV sementara lokal dan mencoba menghapusnya setelah selesai. Kegagalan atau penghentian mendadak dapat menyisakan berkas sementara pada perangkat.
+## Windows: data dan lisensi
 
-### Cadangan, berkas dan notifikasi
+Di Windows, basis data terstruktur memakai AES-256-GCM dengan kunci dilindungi penyimpanan aman Windows (Electron safeStorage/DPAPI); PIN akses opsional 8–16 digit. Audio tidak otomatis mendapat perlindungan yang sama. Windows Hello tidak ditawarkan sebagai fitur tersedia. Perekaman, transkripsi lokal kompatibel dan OCR bergantung pada izin dan sumber daya; WAV sementara dapat tertinggal setelah kegagalan. Dikte Win+H dapat memakai layanan daring sesuai pengaturan. Pembuatan dan pemulihan cadangan Windows memerlukan Pro; cadangan memakai PIN terpisah 8–16 digit dan AES-256-GCM/scrypt. Cadangan otomatis memerlukan aplikasi berjalan dan penyimpanan aman tersedia. PDF, TXT dan ekspor lain dapat memuat data pribadi tanpa perlindungan otomatis. Pengingat dapat terlihat di layar kunci. Microsoft memproses pembayaran dan lisensi, serta dapat memproses data akun, transaksi, lisensi, perangkat dan koneksi sesuai kebijakannya. Pembelian Android dan Windows terpisah. Windows tidak memakai AdMob, pengumuman Firebase atau telemetri jarak jauh pengembang. Permintaan kurs opsional memakai kode mata uang, bukan saldo. Data disimpan hingga dihapus; hapus ekspor terpisah. Pengembang tidak dapat menghapus atau memulihkan basis data lokal dari jarak jauh.
 
-Cadangan portabel dienkripsi dan dilindungi kredensial yang diperlukan formatnya. Cadangan Windows dapat memakai PIN tersendiri sepanjang 8–16 angka. Cadangan otomatis Pro menggunakan folder pilihan dan memerlukan aplikasi berjalan serta penyimpanan aman tersedia; tidak ada cadangan awan dari pengembang. Simpan kredensial dengan aman. PDF, TXT dan berkas ekspor lainnya dapat berisi data pribadi dan tidak otomatis dilindungi PIN aplikasi. Notifikasi lokal bergantung pada izin Windows; judul dan tanggal dapat muncul di layar terkunci.
+## Diagnostik dan pemberitahuan opsional
 
-### Pembelian Pro dan layanan eksternal
+Di Android resmi, Analytics, Crashlytics, Performance Monitoring dan pengumuman FCM bersifat opsional, terpisah dan dinonaktifkan secara bawaan. Diagnostik lokal tidak mengirim catatannya. Layanan yang diizinkan dapat memproses peristiwa penggunaan, ID teknis, data perangkat dan koneksi, gangguan, metrik dan topik bahasa sesuai tujuan. Nominal, PIN, catatan, gambar dan audio tidak sengaja disertakan. Pencabutan tidak menghapus data yang sudah diterima; komponen teknis SDK dapat tetap beroperasi. Iklan AdMob dan verifikasi pembelian dijelaskan di bawah.
 
-Distribusi dan pembukaan fitur Pro melalui pembayaran satu kali di Microsoft Store sedang dipersiapkan. Setelah diterapkan, Microsoft akan memproses pembayaran dan validasi lisensi; aplikasi tidak seharusnya menerima rincian kartu lengkap. Microsoft dapat memproses data akun, transaksi, lisensi, perangkat dan koneksi sesuai kebijakannya. Pembelian Android dan Windows terpisah. Edisi Windows saat ini tidak memiliki iklan, AdMob, pengumuman Firebase atau telemetri jarak jauh pengembang. Permintaan kurs Frankfurter opsional menggunakan kode mata uang, bukan saldo atau catatan; penyedia dapat menerima data teknis koneksi. Tautan eksternal mengikuti kebijakan layanan masing-masing.
+## 1. Aplikasi dan tujuan
 
-### Retensi, penghapusan dan hak
 
-Data lokal disimpan hingga dihapus atau dikeluarkan dari perangkat. Anda dapat mengakses, memperbaiki dan menghapus catatan di aplikasi; cadangan dan ekspor perlu dihapus terpisah. Pengembang tidak dapat menghapus atau memulihkan basis data lokal Anda dari jarak jauh. Untuk pertanyaan privasi dan hak sesuai hukum yang berlaku, hubungi moneyproapp@gmail.com. Pertanyaan pembelian dan lisensi mungkin juga memerlukan dukungan Microsoft.
+Kebijakan ini berlaku untuk Ketenangan Finansial (sebelumnya MyMoney, MeuDinheiro, dan MiDinero), dikembangkan oleh Anselmo Eller, dengan ID paket Android com.anspro.mymoney.app, versi 2.0.0. Aplikasi membantu mengatur pengeluaran, pemasukan, catatan, rekaman suara, tugas, jurnal, dan target tabungan. Aplikasi bukan bank, perusahaan pialang, atau penyedia transaksi perbankan.
 
-[Pernyataan privasi Microsoft](https://privacy.microsoft.com/privacystatement) · moneyproapp@gmail.com
 
----
+Data pribadi utama disimpan pada perangkat. Anda tidak perlu membuat akun daring pada pengembang untuk membuat atau menyimpan data tersebut.
 
-**Android (Ketenangan Finansial) — tersedia di Google Play**
-<!-- pf-windows-20261124:end -->
 
-# Kebijakan Privasi — Ketenangan Finansial
 
-**Terakhir diperbarui:** 15 November 2026  
-**Kontak privasi:** moneyproapp@gmail.com  
-**Cara Ketenangan Finansial menyimpan dan melindungi data di perangkat serta menggunakan layanan eksternal.**
+## 2. Informasi yang Anda masukkan
 
-## 1. Aplikasi, penanggung jawab, dan tujuan
 
-Ketenangan Finansial (sebelumnya MyMoney) dikembangkan oleh Anselmo Eller dan tersedia di Google Play dengan ID paket Android com.anspro.mymoney.app. Aplikasi ini membantu mengelola pengeluaran, pemasukan, tagihan, tugas, catatan, rekaman, jurnal, dan target tabungan. Aplikasi tidak mengakses rekening bank, tidak mentransfer uang, dan tidak mewajibkan akun daring dari pengembang.
+Bergantung pada fitur yang digunakan, aplikasi menyimpan jumlah dan tanggal keuangan, status pembayaran, sumber pemasukan, tugas dan pengingat, isi catatan dan jurnal, target tabungan, rekaman audio, teks hasil pemindaian foto, serta bahasa, negara, mata uang, tema, dan pengaturan akses.
 
-Data yang Anda masukkan digunakan untuk perhitungan, grafik, perkiraan, pengingat, dan pengelolaan pribadi. Isi catatan keuangan dan pribadi tidak dikirim ke pengembang atau digunakan untuk penargetan iklan.
 
-## 2. Data dan penyimpanan lokal
+PIN akses bersifat opsional dan terdiri dari 8 sampai 16 angka. PIN yang terdaftar juga diperlukan untuk operasi cadangan terlindungi dan pengelolaan berkas audio. Jangan menyimpan kata sandi perbankan atau nomor kartu lengkap dalam catatan.
 
-Sesuai fitur yang digunakan, perangkat menyimpan nominal, tanggal, status pembayaran, keterangan, tugas, catatan, jurnal, rekaman, teks hasil pemindaian gambar, target tabungan, serta pengaturan bahasa, negara, mata uang, dan akses. Basis data terstruktur dienkripsi di perangkat dengan AES-256-GCM; kuncinya disimpan dalam penyimpanan aman sistem operasi.
 
-PIN opsional sepanjang 8–16 digit dan biometrik pada perangkat yang mendukung dapat membatasi akses. Aplikasi tidak mengumpulkan templat biometrik. Rekaman audio disimpan di ruang privat aplikasi, tetapi tidak otomatis dienkripsi dengan cara yang sama seperti basis data terstruktur. Tidak ada perlindungan yang dapat menghilangkan seluruh risiko.
 
-## 3. Izin, suara, gambar, dan notifikasi
+## 3. Penyimpanan lokal dan keamanan
 
-Mikrofon, kamera, dan gambar yang dipilih digunakan ketika Anda merekam, mendikte, atau memindai teks. Pengenalan teks gambar (OCR) dilakukan secara lokal; gambar asli tidak otomatis disimpan dalam catatan dan berkas sementara dihapus jika memungkinkan. Transkripsi rekaman tersimpan, jika didukung, membutuhkan pengenalan suara di perangkat. Dikte langsung dapat menggunakan layanan suara sistem atau pihak ketiga yang, sesuai pengaturan perangkat, memproses audio melalui internet.
 
-Dengan izin Anda, aplikasi menjadwalkan pengingat lokal untuk tagihan, pemasukan, tugas, dan catatan. Judul atau tanggal jatuh tempo mungkin terlihat pada layar terkunci. Izin dapat ditolak atau dicabut, tetapi fitur yang terkait mungkin tidak dapat digunakan.
+Data profil terstruktur, termasuk catatan keuangan, pemasukan, catatan teks, dan tugas, dienkripsi saat disimpan dengan AES-256-GCM. Kunci enkripsi disimpan melalui penyimpanan aman sistem operasi. Sebagian preferensi antarmuka dapat menggunakan perlindungan berbeda.
 
-Layar Izin dan persetujuan memberi penjelasan serta tindakan masing-masing untuk kamera, mikrofon, notifikasi, alarm tepat waktu, biometrik, pemilihan foto dan berkas, preferensi iklan, dan ketiga layanan Firebase. Tidak ada tombol “Izinkan semua”. Jika Android mengendalikan izin tersebut, aplikasi menampilkan permintaan sistem atau membuka pengaturan perangkat; pemilihan berkas atau folder hanya diminta saat diperlukan. Fitur tertentu mungkin tidak berfungsi tanpa izinnya, tetapi fitur keuangan utama tetap tersedia.
 
-## 4. Pencadangan dan ekspor
+Berkas audio yang direkam disimpan di area privat aplikasi, tetapi tidak otomatis mendapat enkripsi yang sama seperti basis data terstruktur. PIN, kode pemulihan, dan autentikasi biometrik menggunakan mekanisme keamanan perangkat. Aplikasi tidak mengumpulkan atau menyimpan data sidik jari.
 
-Cadangan data portabel menggunakan AES-256-GCM dan scrypt. Cadangan manual dilindungi PIN. Pengguna Pro dapat mengaktifkan cadangan otomatis luring di folder lokal pilihannya dengan kunci pemulihan terpisah sepanjang 16 digit. Pengembang tidak menerima kunci tersebut dan tidak dapat memulihkan berkas tanpa kredensial yang benar.
 
-Pencadangan dicoba saat aplikasi terbuka atau kembali ke layar depan; proses tidak dijamin saat aplikasi ditutup. Cadangan data tidak otomatis memuat rekaman audio, yang dapat diekspor dalam paket terenkripsi terpisah. Ekspor jurnal TXT atau rekaman yang dibagikan langsung mungkin tidak terenkripsi. Anda menentukan penyimpanan dan penghapusan berkas ekspor. Pengembang tidak menyediakan pencadangan atau sinkronisasi cloud otomatis.
+Tidak ada sistem yang sepenuhnya menghilangkan risiko, khususnya pada perangkat yang dimodifikasi atau tidak terlindungi.
 
-## 5. Iklan dan persetujuan
 
-Versi gratis dapat menampilkan iklan Google AdMob. SDK dapat memproses alamat IP, pengenal perangkat atau iklan, interaksi iklan, dan diagnostik untuk penayangan, pengukuran, keamanan, serta pencegahan penipuan. Permintaan iklan dikonfigurasi sebagai tidak dipersonalisasi, tetapi pemrosesan data teknis masih mungkin terjadi.
+Panel Diagnostik dan Penggunaan Lokal di Pengaturan menyimpan perkiraan jumlah pembukaan aplikasi, kunjungan ke fitur, operasi lokal, dan daftar terbatas kode kesalahan teknis di perangkat. Penghitung disimpan dalam preferensi lokal; kode kesalahan disimpan di penyimpanan aman sistem. PIN, jumlah uang, isi catatan, identitas profil, pesan kesalahan, dan stack trace tidak dicatat. Data tersebut tidak dikirim kepada pengembang atau layanan analitik, dapat dihapus secara terpisah, dan bukan ukuran pemasangan dari Google Play.
 
-Google User Messaging Platform (UMP) mengelola pilihan privasi dan persetujuan jika diwajibkan oleh hukum; jika tersedia, pilihan dapat ditinjau kembali di Pengaturan. Tidak memberikan persetujuan yang diperlukan untuk iklan tidak memblokir fitur utama keuangan dan pribadi. Pengguna Pro dengan lisensi terverifikasi tidak melihat banner iklan.
+
+
+## 4. Suara, transkripsi, kamera, dan OCR
+
+
+Dengan izin mikrofon, Anda dapat merekam catatan suara pada perangkat. Transkripsi berkas audio yang sudah direkam, jika tersedia, mewajibkan pengenalan suara pada perangkat dan tidak mengizinkan pemrosesan audio melalui jaringan. Model bahasa lokal yang kompatibel harus terpasang; beberapa format audio tetap mungkin tidak didukung. Dikte langsung adalah fitur terpisah yang dapat memakai layanan sistem atau pihak ketiga melalui internet sesuai konfigurasi perangkat.
+
+
+Pengenalan teks dari foto (OCR) dilakukan pada perangkat. Foto asli tidak otomatis dilampirkan ke catatan. Aplikasi berupaya menghapus berkas sementara, tetapi sistem operasi atau aplikasi lain mungkin menyimpan salinan sendiri. Hanya teks yang Anda pilih untuk disimpan yang menjadi catatan.
+
+
+Anda dapat menghapus beberapa catatan teks atau audio sekaligus. Penghapusan lokal tidak menghapus salinan yang telah dibagikan atau diekspor.
+
+
+
+## 5. Cadangan dan ekspor
+
+Di Android, pembuatan cadangan manual dan otomatis memerlukan Pro. Free dapat memulihkan satu cadangan per instalasi; percobaan gagal tidak mengurangi hak ini. Cadangan portabel v4 memakai AES-256-GCM dan scrypt; kunci acak dilindungi PIN dan kode pemulihan saat pembuatan. Cadangan otomatis baru memakai kredensial tersebut dan folder lokal pilihan; berkas lama memerlukan kredensial aslinya. Perubahan PIN tidak mengubah berkas lama. Pencadangan dicoba saat aplikasi terbuka atau kembali aktif, tidak dijamin saat ditutup. .mymoney tidak mencakup audio; .myaudio dan .myaudiopack adalah ekspor terpisah yang dilindungi kredensial terkait. Pulihkan data sebelum mengimpor audio. PDF, TXT dan audio yang dibagikan langsung tidak otomatis dilindungi PIN. Anda mengatur penyimpanan dan penghapusan. Cadangan sistem Android tetap dinonaktifkan. Cadangan tidak memindahkan lisensi Pro. Pengembang tidak menyediakan cadangan awan.
+
+## 6. Iklan dan pilihan privasi
+
+
+Pada versi gratis, Google AdMob dapat menampilkan iklan. Bergantung pada perangkat, pilihan persetujuan, dan kebijakan Google, penyedia iklan dapat memproses alamat IP, identitas perangkat dan iklan, interaksi iklan, serta data diagnostik teknis untuk penayangan, pengukuran, keamanan, dan pencegahan penipuan.
+
+
+Aplikasi menggunakan Google User Messaging Platform (UMP) untuk meminta dan memperbarui pilihan privasi di wilayah yang mewajibkannya. Permintaan iklan dilakukan hanya jika diizinkan oleh UMP. Pengaturan preferensi iklan tersedia bila diwajibkan. Iklan banner diminta sebagai iklan tidak dipersonalisasi, tetapi data teknis tetap dapat diproses. Penolakan izin iklan yang diperlukan tidak menghalangi penggunaan fungsi pribadi aplikasi.
+
+
+Pengguna Pro yang telah diverifikasi tidak melihat iklan banner. SDK Google Android mengatur perlakuan iklan dan usia sesuai konfigurasi. Aplikasi tidak mengirim catatan keuangan, teks pribadi, atau rekaman audio ke jaringan iklan.
+
+
+
 
 ### Firebase Analytics, Crashlytics, dan Performance Monitoring — opsional
 
+
 Dalam aplikasi Android resmi, Ketenangan Finansial menyediakan tiga layanan Google Firebase yang terpisah: Analytics (statistik penggunaan), Crashlytics (diagnostik gangguan), dan Performance Monitoring (pengukuran kinerja). Pengguna dapat menyetujui atau menolak masing-masing secara terpisah melalui Pengaturan → Data dan privasi Anda → Izin dan persetujuan. Pengumpulan oleh ketiga layanan tersebut dinonaktifkan secara bawaan dan hanya seharusnya diaktifkan setelah persetujuan yang sesuai. Pada penggunaan pertama atau setelah pembaruan, pemberitahuan dapat mengajak pengguna meninjau pilihan; membuka halaman tersebut atau memilih “Nanti” bukan persetujuan. Pilihan ini terpisah dari preferensi iklan AdMob.
+
 
 Jika Analytics diizinkan, Google dapat menerima peristiwa penggunaan, seperti pembukaan pertama, sesi, dan layar yang dikunjungi, versi aplikasi, model dan sistem perangkat, pengenal instans aplikasi, serta bergantung pada SDK dan pengaturannya, pengenal iklan dan perkiraan lokasi berdasarkan alamat IP. Data tersebut dipakai untuk memahami penggunaan dan meningkatkan aplikasi. Jumlah uang, deskripsi rekening, isi catatan, dan data yang dimasukkan pengguna tidak dimasukkan secara sengaja ke data analitik.
 
+
 Jika Crashlytics diizinkan, Google dapat menerima laporan aplikasi berhenti, kesalahan nonfatal, jejak tumpukan teknis, pengenal instalasi, serta informasi aplikasi, sistem operasi, dan perangkat untuk menyelidiki masalah kestabilan. Diagnostik khusus dibatasi pada kode teknis yang telah ditentukan. PIN, saldo, teks catatan, rekaman audio, atau isi dokumen tidak ditambahkan secara sengaja ke laporan.
+
 
 Jika Performance Monitoring diizinkan, Google dapat menerima durasi pembukaan aplikasi, tampilan layar, dan operasi yang dipantau, metrik kinerja dan jaringan (misalnya waktu permintaan dan alamat layanan tanpa parameter URL atau isi permintaan), serta detail teknis perangkat, versi aplikasi, pengenal instalasi, dan perkiraan lokasi. Pengukuran khusus menggunakan nama teknis tetap tanpa isi keuangan atau pribadi.
 
+
 Penolakan atau pencabutan persetujuan tidak menghalangi fitur keuangan, catatan, tugas, cadangan lokal, atau akses Pro. Pencabutan menghentikan pengumpulan berikutnya oleh layanan terkait, tetapi tidak otomatis menghapus data yang sudah diterima Google. Komponen infrastruktur Firebase, termasuk Firebase Installations, dapat menggunakan pengenal instalasi teknis untuk beroperasi; mematikan peristiwa tidak selalu menghentikan semua pemrosesan teknis SDK. Google dapat memproses data menurut ketentuan penyimpanan dan transfer internasionalnya. Lihat kebijakan privasi Google dan dokumentasi privasi Firebase; untuk data di bawah kendali pengembang, gunakan kontak pada halaman ini.
 
-Documentação do Firebase: https://firebase.google.com/support/privacy  
-Política de Privacidade do Google: https://policies.google.com/privacy
 
-## 6. Pembelian Pro dan layanan eksternal
+[Firebase: Privacy and Security](https://firebase.google.com/support/privacy) · [Google Privacy Policy](https://policies.google.com/privacy).
 
-Pembayaran Pro diproses oleh Google Play; aplikasi tidak menerima rincian kartu lengkap. Untuk memverifikasi atau memulihkan lisensi, aplikasi mengirim ID produk, token pembelian, ID permintaan, dan token sementara Play Integrity melalui HTTPS ke layanan verifikasi Google Cloud. PIN, catatan keuangan, catatan pribadi, dan audio tidak dikirim.
 
-Permintaan kurs kepada API Frankfurter hanya berisi kode mata uang, bukan saldo. Google, Frankfurter, GitHub Pages sebagai penyedia hosting halaman ini, serta situs yang Anda kunjungi secara sukarela dapat memproses data teknis koneksi seperti alamat IP sesuai kebijakan masing-masing.
 
-## 7. Penyimpanan, penghapusan, dan transfer data
+## 7. Pembelian Pro dan pencegahan penipuan
 
-Data lokal tetap berada di perangkat hingga Anda menghapusnya, membersihkan data aplikasi, atau mencopotnya. Fitur pembersihan memungkinkan pemilihan profil dan kategori. Salinan ekspor atau berkas yang dibagikan harus dihapus secara terpisah. Pengembang tidak dapat membaca, menghapus, atau memulihkan basis data terenkripsi di perangkat dari jarak jauh.
 
-Penyedia eksternal dapat menyimpan log teknis untuk operasional, keamanan, pencegahan penipuan, atau kewajiban hukum sesuai masa simpan masing-masing. Layanan tersebut dapat memproses data teknis lintas negara dengan perlindungan yang berlaku; masa simpan pihak ketiga tidak berada di bawah kendali kami.
+Pembayaran produk Pro permanen diproses oleh Google Play. Aplikasi tidak menerima nomor kartu pembayaran lengkap. Untuk memverifikasi atau memulihkan lisensi, aplikasi mengirim melalui HTTPS ID produk, token pembelian Google Play, ID permintaan acak, dan token Play Integrity sementara ke server verifikasi lisensi di Google Cloud.
 
-## 8. Dasar pemrosesan dan hak pengguna
 
-Pemrosesan lokal diperlukan untuk menyediakan fitur yang Anda pilih. Jika relevan, verifikasi pembelian dan pencegahan penipuan berkaitan dengan penyediaan layanan serta kepentingan sah di bidang keamanan. Penggunaan iklan yang memerlukan persetujuan mengikuti pilihan Anda dan hukum setempat. Kewajiban hukum juga dapat berlaku.
+Server memeriksa kepemilikan, status pembelian, dan pengakuan transaksi melalui Google Play Developer API. Server tidak menerima PIN, catatan keuangan, isi catatan, atau audio. Google Play, Play Integrity, dan Google Cloud dapat memproses data keamanan teknis, IP, dan log akses secara terpisah berdasarkan kebijakan operasional, retensi, dan transfer internasional mereka.
 
-Sesuai peraturan yang berlaku, termasuk hukum perlindungan data di Indonesia dan LGPD Brasil jika relevan, Anda dapat meminta informasi, akses, perbaikan, penghapusan, atau menjalankan hak lainnya, termasuk menarik persetujuan jika berlaku. Untuk data yang dikendalikan pengembang, hubungi moneyproapp@gmail.com. Data yang hanya ada di perangkat dikelola melalui aplikasi; untuk data pihak ketiga, hubungi penyedianya.
 
-## 9. Anak-anak dan perubahan
+Lisensi dapat diperiksa kembali setelah pergantian perangkat, pengembalian dana, atau pemulihan. Play Integrity dapat membatasi pembelian pada perangkat yang tidak tersertifikasi atau tidak memenuhi persyaratan keamanan.
 
-Aplikasi ini tidak secara khusus ditujukan untuk anak-anak. Gunakan sesuai klasifikasi usia Google Play dan pendampingan orang tua bila perlu.
 
-Kebijakan akan diperbarui jika fitur, penyedia, atau kewajiban hukum berubah. Tanggal di atas menunjukkan versi yang berlaku.
 
----
+## 8. Notifikasi dan izin
 
-<!-- FCM-20261120: atualização pública da política 1.3.0 -->
+
+Dengan persetujuan Anda, aplikasi menjadwalkan pengingat lokal yang dapat menampilkan judul dan tanggal tagihan, catatan, atau tugas pada notifikasi perangkat. Pengaturan perangkat dapat membuat sebagian data terlihat di layar terkunci. Anda dapat menonaktifkannya dari aplikasi atau Android. Ketepatan waktu dipengaruhi oleh izin dan penghematan baterai.
+
+
+Izin kamera, mikrofon, notifikasi, biometrik, dan pemilihan berkas diminta saat fitur terkait digunakan. Jika mengaktifkan cadangan otomatis Pro, Anda memberi akses berkelanjutan hanya ke folder lokal yang dipilih. Akses dapat dicabut melalui Android atau dengan mematikan fitur.
+
+
+Layar Izin dan persetujuan memberi penjelasan serta tindakan masing-masing untuk kamera, mikrofon, notifikasi, alarm tepat waktu, biometrik, pemilihan foto dan berkas, preferensi iklan, dan ketiga layanan Firebase. Tidak ada tombol “Izinkan semua”. Jika Android mengendalikan izin tersebut, aplikasi menampilkan permintaan sistem atau membuka pengaturan perangkat; pemilihan berkas atau folder hanya diminta saat diperlukan. Fitur tertentu mungkin tidak berfungsi tanpa izinnya, tetapi fitur keuangan utama tetap tersedia.
+
+
+
+## 9. Kurs dan layanan eksternal
+
+
+Kartu beranda opsional mengambil kurs referensi dari Frankfurter API. Hanya kode mata uang yang diperlukan yang dikirim, bukan saldo, nilai transaksi, atau catatan pribadi. Penyedia dapat memperoleh data koneksi teknis seperti alamat IP.
+
+
+Tautan yang dibuka secara sukarela (YouTube, kebijakan, toko, dukungan) serta pembaruan di Google Play tunduk pada kebijakan penyedia masing-masing. Layanan eksternal utama mencakup Google (Play, Billing, Play Integrity, AdMob/UMP, Google Cloud) dan Frankfurter sesuai fitur yang dipakai. Lihat pula Kebijakan Privasi Google.
+
+
+[Google Privacy Policy](https://policies.google.com/privacy?hl=id)
+
+
+
+## 10. Penyimpanan dan penghapusan
+
+
+Data lokal disimpan sampai dihapus, data aplikasi dibersihkan atau aplikasi dihapus. Hapus kategori dan profil di Pengaturan; ekspor dan salinan yang diterima perangkat lain harus dihapus terpisah. Pengembang tidak mengelola akun daring atau server sinkronisasi pusat dan tidak dapat membaca, memulihkan atau menghapus basis data lokal dari jarak jauh. Retensi data teknis eksternal bergantung pada penyedia dan kewajiban hukum. Hubungi kontak privasi untuk menjalankan hak yang berlaku, seperti akses, koreksi dan penghapusan, termasuk LGPD jika berlaku. Jangan kirim PIN atau catatan keuangan ke dukungan. Situs resmi dihosting di GitHub Pages, yang dapat memproses data akses teknis seperti alamat IP. Video dan tautan eksternal, termasuk YouTube dan toko aplikasi, tunduk pada kebijakan penyedia masing-masing.
+
+
+
+## 11. Anak-anak dan remaja
+
+
+Aplikasi ini tidak secara khusus ditujukan kepada anak-anak. Penggunaannya mengikuti klasifikasi usia Google Play dan pendampingan orang tua bila diperlukan. Aplikasi tidak menyediakan layanan keuangan yang diatur.
+
+
+
+## 12. Hak, perubahan, dan kontak
+
+
+Anda dapat melihat, memperbaiki, dan menghapus catatan lokal melalui aplikasi. Sesuai hukum yang berlaku, termasuk LGPD Brasil dan ketentuan perlindungan data di wilayah Anda, Anda dapat meminta informasi atau menjalankan hak atas data pribadi yang mungkin diproses pengembang. Untuk pilihan iklan, gunakan pengaturan aplikasi atau penyedia. Dukungan tidak dapat memulihkan data lokal terenkripsi tanpa akses ke perangkat.
+
+
+Kebijakan ini dapat diperbarui jika fitur, penyedia, atau kewajiban hukum berubah. Tanggal yang tertera menunjukkan revisi terakhir.
+
+
+
+## 13. Pengendali data dan kontak
+
+
+Pengembang dan kontak privasi: Anselmo Eller — moneyproapp@gmail.com.
+
+
+[moneyproapp@gmail.com](mailto:moneyproapp@gmail.com)
+
+
+
+
+
 ## Pengumuman resmi opsional — Firebase Cloud Messaging
+
 
 Pada versi Android yang mendukung, Ketenangan Finansial dapat mengirim pengumuman umum tentang pembaruan, pemeliharaan, dan fitur baru melalui Firebase Cloud Messaging (FCM) dari Google. Fitur ini dinonaktifkan secara bawaan dan hanya diaktifkan setelah Anda memilih untuk menerimanya di Pusat Notifikasi serta memberikan izin Android yang diperlukan.
 
+
 Dengan persetujuan Anda, Firebase dapat memproses token pendaftaran teknis dan pengenal instalasi, topik yang sesuai dengan bahasa pilihan di aplikasi, alamat IP, serta data teknis perangkat dan pengiriman. Data tersebut digunakan untuk menyalurkan pesan. Saldo, pengeluaran, PIN, isi catatan, rekaman, dan berkas cadangan tidak disertakan dalam pesan FCM. Pengembang tidak menyimpan basis data token pengguna sendiri.
+
 
 Bahasa pesan mengikuti bahasa yang dipilih di aplikasi, yang dapat berbeda dari bahasa Android. Saat bahasa berubah, aplikasi mencoba berhenti berlangganan topik lama sebelum bergabung dengan topik baru. Saat offline, perubahan dan pembatalan mungkin tertunda hingga koneksi kembali. Pengiriman tidak dijamin; notifikasi dapat muncul pada layar kunci sesuai pengaturan perangkat.
 
+
 Anda dapat menonaktifkan pengumuman kapan saja melalui Pusat Notifikasi. Pilihan ini terpisah dari pengingat lokal, izin Analytics, Crashlytics, Performance Monitoring, dan pengaturan iklan. Google memproses informasi teknis menurut kebijakan privasinya. Tidak diperlukan pembelian Pro.
 
-## Versi 1.3.0: cadangan v4
 
-Pada versi 1.3.0, cadangan data portabel terbaru memakai format v4 yang terenkripsi dan dapat dipulihkan menggunakan PIN asli atau kode pemulihan yang kompatibel, sesuai berkas. Cadangan lama mungkin tetap membutuhkan kredensial awal; mengganti PIN tidak mengubah berkas lama. Cadangan otomatis Pro tetap offline dalam folder pilihan dengan kunci pemulihan terpisah. Audio mungkin memerlukan arsip terenkripsi terpisah. Tidak ada sinkronisasi data keuangan ke server pengembang.
+[Firebase Privacy and Security](https://firebase.google.com/support/privacy) · [Google Privacy Policy](https://policies.google.com/privacy)
 
-Fitur saat ini: pengeluaran, pemasukan, prakiraan, grafik dan laporan PDF, tagihan berulang, cicilan, tugas, catatan suara, OCR lokal, PIN 8–16 digit, biometrik, cadangan lokal terenkripsi, dan pilihan tema. Pengumuman resmi bersifat opsional dan memerlukan versi aplikasi yang kompatibel.
 
-## Unduh Ketenangan Finansial di Google Play
 
-Halaman resmi aplikasi Android. Instalasi dilakukan melalui Google Play. [Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app&hl=id_ID).
-
-![QR Code — Google Play](assets/qr-play-id.png)
+[Kebijakan privasi](https://anselmoeller.github.io/mymoney-privacidade/id/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)

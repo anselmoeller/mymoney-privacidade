@@ -1,135 +1,169 @@
-<!-- pf-windows-20261124:start -->
-## Política de privacidade — Android e Windows
+# Política de privacidade — Paz Financeira 2.0.0
 
-**Complemento Windows: 24 de novembro de 2026**
+Revisão: 10 de dezembro de 2026
 
-Esta política abrange as versões Android e Windows do aplicativo, desenvolvido por Anselmo Eller. As seções originais abaixo descrevem o Android; as regras específicas do Windows estão neste complemento. A versão Windows está em preparação para a Microsoft Store e ainda não foi lançada publicamente. As informações de licenciamento descrevem a integração planejada, sujeita à revisão antes do lançamento.
+## Sincronização local
 
-### Dados e segurança local
+A sincronização Pro é voluntária entre dispositivos Android (10 ou superior) e Windows autorizados na mesma rede privada. O Windows atua como anfitrião. O pareamento e a comunicação usam credenciais, identificadores de vínculo e banco, IP e porta locais, impressão digital do certificado, hashes, estados de troca e informações de conflitos; o transporte utiliza TLS 1.3 com verificação do certificado vinculado. Registros financeiros, notas, tarefas e gravações compatíveis podem ser transferidos conforme as capacidades negociadas, permissões, arquivos disponíveis e limites de tamanho. A sincronização automática depende da disponibilidade e do estado dos aplicativos. Não usa servidor de sincronização do desenvolvedor. Revogar o vínculo impede trocas futuras, mas não apaga cópias já recebidas. PIN e licença Pro não são sincronizados. Mantenha backup independente.
 
-O Windows permite registrar despesas, rendas, tarefas, lembretes, notas, diário, metas de poupança, recibos, áudio, texto reconhecido e preferências. Os bancos estruturados são armazenados localmente com AES-256-GCM; a chave é protegida pelo armazenamento seguro do Windows (Electron safeStorage/DPAPI). O PIN de acesso é opcional, de 8 a 16 dígitos. Não há conta online do desenvolvedor nem sincronização automática de registros. A proteção depende do dispositivo e não elimina todos os riscos. A biometria Windows Hello ainda não está disponível.
+## Planejamento familiar e importação
 
-### Microfone, ditado e OCR
+As ferramentas Pro processam localmente dados informados para planejar compras, projeções, diagnóstico, assinaturas, registro rápido, orçamento familiar e quitação de dívidas. A importação de extratos lê arquivos escolhidos pelo usuário (OFX, QFX, CSV e XLSX compatíveis), podendo conter datas, valores, descrições e identificadores de transações; a revisão precede a gravação, sem exigir credenciais bancárias. Planejamento familiar permite guardar nomes ou apelidos, rendas, contribuições, despesas e metas, e compartilhar um resumo criptografado somente para leitura, com chave separada. Não é uma conta familiar online; confira o conteúdo e envie a chave por canal separado. Quem recebe o arquivo pode conservar uma cópia; não existe revogação remota do arquivo compartilhado. Projeções não garantem resultados.
 
-O microfone é usado somente quando você solicita a gravação. A transcrição interna tenta usar um reconhecedor local do Windows compatível com o idioma; sua disponibilidade depende das permissões, componentes instalados e formato de áudio. Se você utilizar o ditado do sistema (Win + H), o serviço de voz do Windows poderá processar informações online conforme suas configurações. O OCR usa arquivos escolhidos por você e recursos locais compatíveis. Não há envio automático de gravações ao desenvolvedor para transcrição. Para transcrever, o aplicativo cria um arquivo WAV temporário local e tenta removê-lo ao terminar. Uma falha ou interrupção abrupta pode deixar arquivos temporários no dispositivo.
+## Windows: dados e licenças
 
-### Backups, arquivos e notificações
+No Windows, bancos estruturados usam AES-256-GCM e a chave é protegida pelo armazenamento seguro do sistema (Electron safeStorage/DPAPI); o PIN de acesso opcional tem 8 a 16 dígitos. Áudios não recebem automaticamente a mesma proteção. Windows Hello não é anunciado como disponível. Gravação, transcrição local compatível e OCR dependem de permissões e recursos; arquivos WAV temporários podem permanecer após falha. O ditado do sistema (Win+H) pode usar serviços online conforme configuração. Criação e restauração de backups no Windows exigem Pro; o backup Windows usa PIN próprio de 8 a 16 dígitos e criptografia AES-256-GCM/scrypt. Backups automáticos exigem aplicativo em execução e cofre disponível. PDF, TXT e outras exportações podem conter dados pessoais e não são protegidos automaticamente. Lembretes podem aparecer na tela bloqueada. A Microsoft processa pagamentos e licenças da edição Windows; pode tratar dados de conta, transação, licença, dispositivo e conexão conforme sua política. Compras Android e Windows são independentes. Windows não usa AdMob, comunicados Firebase nem telemetria remota do desenvolvedor. A consulta opcional de câmbio usa códigos de moeda, não saldos. Os dados ficam até exclusão; remova exportações separadamente. O desenvolvedor não consegue apagar nem recuperar bancos locais à distância.
 
-As cópias portáteis são criptografadas e protegidas pela credencial exigida pelo formato. Backups Windows podem utilizar um PIN próprio de 8 a 16 dígitos, independente do PIN de acesso. As cópias automáticas Pro usam a pasta escolhida e exigem que o programa esteja em execução e o cofre disponível; não há backup online do desenvolvedor. Mantenha a credencial em segurança. PDFs, TXT e outros arquivos exportados podem conter dados pessoais e não são automaticamente protegidos pelo PIN do app. As notificações locais dependem das permissões do Windows; títulos e datas podem ficar visíveis na tela bloqueada.
+## Diagnóstico e comunicações opcionais
 
-### Compras Pro e serviços externos
+Na edição oficial Android, Analytics, Crashlytics, Performance Monitoring e comunicados FCM são opcionais, independentes e desativados por padrão. O diagnóstico local não transmite registros. Os serviços autorizados podem processar eventos de uso, identificadores técnicos, dados de dispositivo e conexão, falhas ou métricas e tópicos de idioma, conforme sua finalidade. Não são adicionados intencionalmente valores financeiros, PIN, notas, imagens ou áudios. Revogar a autorização não elimina dados já recebidos pelo fornecedor; componentes técnicos do SDK podem continuar a operar. A publicidade AdMob e a verificação de compras são tratadas nas seções abaixo.
 
-A distribuição e o desbloqueio Pro por compra única estão sendo preparados para a Microsoft Store. Quando implementado, o pagamento e a validação de licença serão processados pela Microsoft; o aplicativo não deverá receber os dados completos do cartão. A Microsoft poderá tratar dados de conta, transação, licença, dispositivo e conexão segundo suas políticas. Compras Android e Windows são independentes. A versão Windows atual não inclui publicidade, AdMob, comunicados Firebase nem telemetria remota do desenvolvedor. Consultas opcionais de câmbio à API Frankfurter usam códigos de moedas, não saldos ou notas; o provedor pode receber dados técnicos de conexão. Links externos seguem as políticas dos respectivos serviços.
+## 1. Aplicativo e finalidade
 
-### Retenção, exclusão e direitos
 
-Os dados locais são mantidos até serem excluídos ou removidos do dispositivo. Você pode consultar, corrigir e limpar registros no aplicativo; backups e exportações devem ser removidos separadamente. O desenvolvedor não pode apagar ou recuperar remotamente seu banco local. Para dúvidas e direitos de privacidade conforme a legislação aplicável, inclusive LGPD, entre em contato com moneyproapp@gmail.com. Solicitações de compra e licença também podem exigir atendimento da Microsoft.
+Esta política se aplica ao aplicativo Paz Financeira (anteriormente MyMoney, MeuDinheiro e MiDinero), desenvolvido por Anselmo Eller, identificador Android com.anspro.mymoney.app, versão 2.0.0. A ferramenta organiza finanças pessoais, rendas, anotações, áudios, tarefas, diário e planejamento de poupança; não é banco, corretora nem realiza transações bancárias.
 
-[Política de privacidade da Microsoft](https://privacy.microsoft.com/privacystatement) · moneyproapp@gmail.com
 
----
+O uso principal é local. Não é necessário criar uma conta online do desenvolvedor para armazenar seus registros.
 
-**Android — disponível na Google Play**
-<!-- pf-windows-20261124:end -->
 
-# Política de Privacidade — Paz Financeira
 
-**Última atualização:** 15 de novembro de 2026  
-**Contato para privacidade:** moneyproapp@gmail.com  
-**Como o Paz Financeira armazena seus registros, protege os dados e utiliza serviços externos.**
+## 2. Dados fornecidos pelo usuário
 
-## 1. Aplicativo, responsável e finalidade
 
-O Paz Financeira (anteriormente MyMoney), desenvolvido por Anselmo Eller, identifica-se na Google Play pelo pacote Android com.anspro.mymoney.app. Organiza despesas, rendas, contas, tarefas, notas, áudios, diário e poupança. Não acessa contas bancárias nem movimenta dinheiro. Não é necessário criar uma conta online com o desenvolvedor.
+O aplicativo pode guardar, conforme as funções utilizadas: valores e datas de contas e recebimentos; nomes e observações; tarefas e lembretes; textos e registros de diário; metas de poupança; gravações de voz feitas por você; texto reconhecido de imagens; idioma, país, moeda, tema e preferências de acesso.
 
-O aplicativo usa os registros que você insere para cálculos, gráficos, previsões, lembretes e organização pessoal. O conteúdo financeiro e pessoal não é enviado ao desenvolvedor nem usado para segmentar anúncios.
 
-## 2. Informações e armazenamento local
+O PIN opcional de acesso tem de 8 a 16 dígitos. Um PIN cadastrado também é necessário para proteger operações de backup e para abrir o gerenciamento de arquivos de áudio. Não inclua senhas bancárias ou dados completos de cartão nas notas.
 
-Conforme as funções utilizadas, ficam no aparelho valores, datas, estados de pagamento, descrições, tarefas, anotações, registros do diário, gravações, textos reconhecidos de imagens, metas de poupança e preferências de idioma, país, moeda e acesso. Os bancos estruturados são criptografados localmente com AES-256-GCM; as chaves ficam no armazenamento seguro do sistema operacional.
 
-O PIN opcional de 8 a 16 dígitos e a biometria, quando disponível, protegem o acesso; o aplicativo não coleta modelos biométricos. Arquivos de áudio ficam na área privada do app, mas não são automaticamente criptografados como os bancos estruturados. Nenhuma proteção elimina todos os riscos, especialmente em aparelhos sem bloqueio ou comprometidos.
 
-## 3. Permissões, voz, imagens e notificações
+## 3. Onde ficam os registros e como são protegidos
 
-Microfone, câmera e seleção de imagens são acessados quando você usa gravação, ditado ou digitalização de texto. O reconhecimento de texto em imagens (OCR) ocorre localmente; a imagem original não é salva automaticamente na nota e os arquivos temporários são eliminados quando possível. A transcrição de gravações, quando compatível, exige reconhecimento no dispositivo. O ditado ao vivo pode utilizar serviços de voz do sistema ou de terceiros, que podem processar áudio pela rede conforme as configurações do aparelho.
 
-As notificações de contas, rendas, tarefas e notas são agendadas localmente com sua autorização. Títulos e vencimentos poderão aparecer na tela bloqueada. As permissões podem ser recusadas ou revogadas, mas os recursos correspondentes podem deixar de funcionar.
+Os dados estruturados dos perfis (incluindo despesas, rendas, notas de texto e tarefas) ficam no armazenamento local criptografado com AES-256-GCM. As chaves são protegidas em armazenamento seguro disponibilizado pelo sistema. Preferências de interface podem ter proteção distinta.
 
-A Central de Permissões e Consentimentos reúne explicações e ações individuais para câmera, microfone, notificações, alarmes exatos, biometria, seleção de fotos e arquivos, preferências de anúncios e os três serviços Firebase. Não existe autorização global “Permitir tudo”. Quando o Android controla a permissão, o aplicativo solicita a confirmação do sistema ou direciona às configurações do dispositivo; a escolha de arquivos ou pastas ocorre apenas quando necessária. Algumas funções específicas podem ficar indisponíveis sem sua permissão, mas o uso financeiro básico continua possível.
 
-## 4. Backups e exportações
+Arquivos de áudio gravados ficam na área privada do aplicativo, mas não recebem automaticamente a mesma criptografia dos bancos estruturados. O PIN, o código de recuperação e a biometria seguem mecanismos específicos do dispositivo. O aplicativo Paz Financeira não recebe nem armazena sua impressão digital.
 
-Backups de dados portáteis usam AES-256-GCM e scrypt. Backups manuais são protegidos por PIN. No Pro, o backup automático offline salva em uma pasta local escolhida por você e utiliza uma chave independente de recuperação de 16 dígitos. O desenvolvedor não recebe essa chave e não pode recuperar arquivos sem a credencial correta.
 
-O backup automático é tentado com o aplicativo aberto ou quando ele volta ao primeiro plano, sem garantia de execução com o app fechado. Áudios não integram automaticamente o backup de dados; podem ser exportados em pacotes criptografados separados. Exportações TXT do diário e áudios compartilhados diretamente podem não ter criptografia. Você escolhe onde guardar e excluir esses arquivos. O desenvolvedor não oferece sincronização ou backup automático em nuvem.
+Nenhuma proteção garante segurança absoluta, especialmente em dispositivos adulterados ou compartilhados sem bloqueio.
 
-## 5. Publicidade e consentimento
 
-A versão gratuita pode exibir anúncios do Google AdMob. O SDK pode tratar endereço IP, identificadores do aparelho ou publicidade, interações com anúncios e diagnósticos para veiculação, medição, segurança e prevenção de fraude. Os anúncios são solicitados como não personalizados; isso não impede todo processamento técnico.
+O painel Diagnóstico local e utilização, em Configurações, registra no próprio aparelho contagens aproximadas de aberturas, acessos por área e operações, além de uma lista limitada de códigos de erro técnico. As contagens ficam em preferências locais; os códigos são guardados no armazenamento seguro do sistema. Não são registrados PIN, valores financeiros, conteúdo de notas, identificação de perfil, mensagens ou pilhas de erros. Esses registros não são enviados ao desenvolvedor nem a serviços de análise e podem ser apagados separadamente no painel. O painel não mede instalações da Play Store.
 
-A Google User Messaging Platform (UMP) gerencia escolhas de privacidade e consentimento quando exigidos e, quando aplicável, permite revisá-los nas Configurações. A falta de consentimento necessário à publicidade não bloqueia as funções pessoais e financeiras. Usuários Pro com licença confirmada não veem banners.
 
-### Firebase Analytics, Crashlytics e Performance Monitoring — opcionais
 
-Na versão oficial do aplicativo para Android, o Paz Financeira disponibiliza três serviços distintos do Google Firebase: Analytics (estatísticas de utilização), Crashlytics (diagnóstico de falhas) e Performance Monitoring (análise de desempenho). Cada coleta pode ser autorizada ou recusada separadamente em Configurações → Seus dados e privacidade → Permissões e consentimentos. A coleta desses três serviços é configurada como desativada por padrão e só deve ser habilitada após a escolha correspondente. No primeiro uso ou após atualização, um aviso pode convidar à revisão; abrir a central ou escolher “Agora não” não representa consentimento. Essas escolhas são independentes das preferências de anúncios do AdMob.
+## 4. Áudios, transcrição, câmera e OCR
 
-Com o Analytics autorizado, o Google pode receber eventos de uso do aplicativo, como primeira abertura, sessões, telas acessadas, versão do app, modelo e sistema do dispositivo, identificador da instância do aplicativo e, conforme o SDK e as configurações, identificadores de publicidade e localização aproximada inferida do endereço IP. Esses registros servem para medir utilização e melhorar a experiência; não incluem intencionalmente valores financeiros, nomes de contas, notas ou outros conteúdos digitados.
 
-Com o Crashlytics autorizado, o Google pode receber relatórios de travamento e de erros não fatais, rastros técnicos de execução (stack traces), identificadores da instalação e informações sobre aplicativo, sistema e dispositivo, para investigar problemas de estabilidade. Os diagnósticos personalizados são limitados a códigos técnicos previamente definidos; o aplicativo não adiciona intencionalmente PINs, saldos, textos, áudios ou conteúdo de documentos aos relatórios.
+Ao autorizar o microfone, você pode gravar notas de voz no dispositivo. A transcrição de um arquivo de áudio previamente gravado, quando compatível, exige reconhecimento no próprio dispositivo e não permite processamento de áudio pela rede. O botão aparece apenas quando o sistema informa que existe um modelo local compatível; ainda assim o formato de áudio pode não ser aceito. O ditado ao vivo, oferecido separadamente, pode utilizar serviços de voz do sistema ou fornecedores de tecnologia que, conforme a configuração, podem processar voz pela rede. A disponibilidade varia conforme Android, iOS, idioma e aparelho.
 
-Com o Performance Monitoring autorizado, o Google pode receber tempos de inicialização, renderização e operações monitoradas, métricas de desempenho e de rede (por exemplo, duração da requisição e endereço do serviço, sem parâmetros de URL ou conteúdo da requisição), além de dados técnicos do aparelho, versão do app, identificadores de instalação e localização aproximada. As medições personalizadas usam nomes técnicos fixos, sem conteúdo financeiro ou pessoal.
 
-Recusar ou revogar qualquer uma dessas autorizações não impede as funções financeiras, anotações, tarefas, backups locais ou acesso Pro. A revogação interrompe a coleta futura do serviço correspondente, mas não apaga automaticamente informações já recebidas pelo Google. Componentes de infraestrutura do Firebase, como Firebase Installations, podem utilizar identificadores técnicos para operar; desativar eventos de Analytics, Crashlytics ou Performance não equivale necessariamente a impedir todo processamento técnico dos SDKs. O Google pode tratar dados conforme seus próprios prazos e regras, inclusive internacionalmente. Informações sobre tratamento, retenção e direitos estão na Política de Privacidade do Google e na documentação de privacidade do Firebase; para solicitações ao desenvolvedor, use o contato indicado nesta página.
+Ao fotografar ou selecionar uma imagem para “Digitalizar anotação”, o reconhecimento de texto é executado localmente. A imagem não é anexada automaticamente ao banco; o aplicativo tenta descartar imagens temporárias de seu cache, embora o sistema e aplicativos externos possam manter cópias próprias. Apenas o texto que você confirmar será salvo como anotação.
 
-Documentação do Firebase: https://firebase.google.com/support/privacy  
-Política de Privacidade do Google: https://policies.google.com/privacy
 
-## 6. Compras Pro e serviços externos
+Em Anotações Pessoais, você pode selecionar vários registros de texto e áudio para excluir. A exclusão local não remove cópias que você já exportou ou compartilhou.
 
-As compras Pro são processadas pela Google Play, sem que o aplicativo receba dados completos do cartão. Para verificar ou restaurar licenças, o app envia por HTTPS ao verificador em Google Cloud o identificador do produto, token da compra, identificador de solicitação e token temporário Play Integrity. Esse processo não transmite PIN, registros financeiros, notas ou áudios.
 
-As consultas de câmbio usam a API Frankfurter e enviam apenas códigos de moedas, nunca seus saldos. Google, Frankfurter, o GitHub Pages (que hospeda esta página) e os sites acessados voluntariamente podem tratar dados técnicos de conexão, como IP, conforme suas próprias políticas.
 
-## 7. Retenção, exclusão e transferências
+## 5. Backups e exportações
 
-Os dados locais permanecem até você excluí-los, limpar o armazenamento ou desinstalar o app. A limpeza no aplicativo permite selecionar perfis e categorias. Cópias exportadas ou compartilhadas devem ser apagadas separadamente. O desenvolvedor não consegue ler, excluir ou recuperar remotamente os bancos locais criptografados.
+No Android, criar backups manuais ou automáticos exige Pro. Free pode restaurar uma cópia existente uma vez por instalação; tentativas sem sucesso não consomem a possibilidade. Backups portáteis v4 usam AES-256-GCM e scrypt; a chave aleatória é protegida pelo PIN e pelo código de recuperação vigente na criação. As cópias automáticas novas usam essas credenciais e a pasta local escolhida; arquivos legados exigem a credencial original. Alterar o PIN não modifica arquivos anteriores. O backup automático é tentado com o aplicativo aberto ou retomado, sem garantia quando fechado. Arquivos .mymoney não incluem áudio; pacotes .myaudio e .myaudiopack são separados e protegidos pela credencial correspondente. Restaure os dados antes de importar áudios. PDF, TXT e áudio compartilhado diretamente não são automaticamente protegidos pelo PIN. Você controla o destino e a exclusão. O backup do sistema Android permanece desativado. Backups não transferem a licença Pro. Não existe backup em nuvem do desenvolvedor.
 
-Fornecedores externos podem manter registros técnicos para operação, segurança, prevenção de fraude ou exigências legais, conforme seus prazos. Esses serviços podem processar dados técnicos internacionalmente sob as garantias aplicáveis; não controlamos os períodos de conservação estabelecidos independentemente por terceiros.
+## 6. Publicidade e consentimento
 
-## 8. Fundamentos legais e direitos
 
-O tratamento local atende às funcionalidades solicitadas. Quando aplicável, a verificação de compras se relaciona à prestação do serviço e a interesses legítimos de segurança; tratamentos publicitários sujeitos a consentimento dependem das suas escolhas e da lei regional. Obrigações legais também podem justificar determinados registros técnicos.
+Na versão gratuita, o SDK Google AdMob pode mostrar anúncios. Conforme o dispositivo, as opções de consentimento e as políticas do Google, serviços publicitários podem coletar ou compartilhar endereço IP, identificadores de dispositivo e publicidade, diagnósticos e informações de exibição/interação com anúncios para entrega, mensuração e prevenção de fraude. O aplicativo usa a plataforma de consentimento do Google (UMP) para consultar as escolhas de privacidade e apresentar mensagens quando exigidas na região do usuário. Antes de solicitar anúncios, verifica se a UMP permite a solicitação. Quando o Google exigir uma opção de revisão, o menu Configurações disponibiliza **Preferências de anúncios**. Os banners são solicitados com a configuração de anúncios não personalizados; mesmo assim, pode haver tratamento de dados técnicos para veiculação, mensuração, segurança e prevenção de fraude. A ausência de autorização necessária para publicidade não impede o uso das funções pessoais e financeiras.
 
-Conforme a legislação aplicável, inclusive LGPD e RGPD, você pode solicitar acesso, informações, correção, exclusão, portabilidade, oposição ou revogação do consentimento quando cabíveis. Para dados sob controle do desenvolvedor, contate moneyproapp@gmail.com. Registros que permanecem somente no aparelho são gerenciados por você. Para informações tratadas por terceiros, utilize também os canais desses serviços.
 
-## 9. Crianças e atualizações
+Na modalidade Paz Financeira Pro reconhecida pelo aplicativo, os banners publicitários deixam de ser exibidos. A configuração de publicidade e de tratamento para faixas etárias é aplicada pelo SDK do Google no Android. Isso não elimina o tratamento independente já realizado pela Google Play, nem impede consultas técnicas de validação de compras. Nenhum lançamento financeiro, nota ou áudio é enviado pelo aplicativo Paz Financeira à rede de anúncios.
 
-O aplicativo não é direcionado especificamente a crianças. Seu uso deve seguir a classificação etária exibida na Google Play e a orientação dos responsáveis, quando necessária.
 
-A política será atualizada se mudarem funcionalidades, fornecedores ou exigências legais. A data acima identifica a revisão vigente.
 
----
+## 7. Compras Paz Financeira Pro e verificação antifraude
 
-<!-- FCM-20261120: atualização pública da política 1.3.0 -->
+
+O pagamento do produto permanente Paz Financeira Pro é processado pela Google Play. O aplicativo não recebe o número completo do seu cartão. Para validar a compra ou restaurar a licença, o app transmite via HTTPS ao serviço servidor de verificação de licença no Google Cloud: identificador do produto, token de compra da Google Play, identificador aleatório da solicitação e token temporário da Play Integrity.
+
+
+O servidor consulta a Google Play Developer API para confirmar titularidade, estado da compra e reconhecimento. O serviço não recebe o PIN, dados financeiros, textos pessoais ou gravações. Google Play, Play Integrity e a infraestrutura Google Cloud podem tratar dados técnicos de segurança, endereço IP e registros de solicitação de acordo com suas políticas e necessidades operacionais. O prazo exato de conservação de registros técnicos e sua eventual transferência internacional dependem das configurações e regras dos respectivos serviços. A validação acontece para confirmar licenças legítimas e combater fraudes.
+
+
+Licenças podem ser verificadas novamente após alterações de aparelho, reembolsos ou restaurações. A proteção Play Integrity pode limitar compras em aparelhos sem certificação ou que não atinjam os requisitos de segurança.
+
+
+
+## 8. Notificações e recursos do dispositivo
+
+
+Com sua autorização, o app pode agendar lembretes e mostrar títulos/datas de contas, tarefas ou anotações nas notificações locais. Essas informações poderão ficar visíveis na tela bloqueada, dependendo das configurações de notificações do dispositivo. Você pode desativá-las nas configurações do aplicativo Paz Financeira ou do aparelho. A entrega exata depende das permissões do sistema e das restrições de bateria.
+
+
+O aplicativo pode solicitar permissão para câmera, microfone, notificações, biometria e seleção pontual de arquivos. Se você ativar o backup automático Pro, concede acesso persistente apenas à pasta local escolhida para criar e verificar cópias, revogável nas configurações do Android ou pela desativação do recurso. O aplicativo Paz Financeira não examina outras pastas nem suas fotos sem sua autorização.
+
+
+
+## 9. Cotações e serviços externos
+
+
+O cartão informativo do menu pode consultar cotações de referência da API Frankfurter. Somente códigos de moedas necessários à consulta são enviados; não são enviados saldos, valores das suas contas nem notas. O provedor pode receber dados técnicos da conexão, como endereço IP.
+
+
+Links abertos voluntariamente (YouTube, Política de Privacidade, loja e suporte) e a verificação de atualizações pela Google Play estão sujeitos ao processamento independente de seus respectivos serviços. Os principais fornecedores externos são **Google (Google Play, Google Play Billing, Play Integrity, AdMob/UMP e Google Cloud)** e **Frankfurter**, conforme a funcionalidade acionada. Seus dados de registros financeiros, notas e áudios não são enviados pelo aplicativo a esses serviços como parte das consultas de cotações ou anúncios. Consulte também a [Política de Privacidade do Google](https://policies.google.com/privacy?hl=pt-BR).
+
+
+
+## 10. Prazo de armazenamento e exclusão
+
+
+Os registros locais são mantidos até exclusão, limpeza de dados ou remoção do app. Configurações permite limpar categorias e perfis; cópias, exportações e dados já recebidos por outro dispositivo devem ser excluídos separadamente. O desenvolvedor não mantém conta ou servidor de sincronização de registros e não consegue ler, apagar ou recuperar remotamente bancos locais. A retenção de dados técnicos externos depende do serviço e das obrigações legais. Você pode solicitar informações, acesso, correção, eliminação e demais direitos aplicáveis, inclusive LGPD, pelo contato informado nesta política. Não envie PIN ou dados financeiros ao suporte. As páginas oficiais são hospedadas no GitHub Pages, que pode tratar dados técnicos de acesso, como IP. Vídeos e links externos, como YouTube e lojas, seguem as políticas dos respectivos serviços.
+
+
+
+## 11. Crianças e adolescentes
+
+
+O aplicativo Paz Financeira não é destinado especificamente a crianças. O aplicativo deve ser utilizado por pessoas dentro da classificação etária exibida na Google Play, com orientação de responsáveis quando apropriado. Não fornece serviços financeiros regulados.
+
+
+
+## 12. Direitos, alterações e contato
+
+
+Você pode consultar, alterar e excluir seus dados locais no aplicativo. Conforme a legislação aplicável, incluindo a Lei Geral de Proteção de Dados brasileira (LGPD) e normas de outras regiões, você pode solicitar informações sobre o tratamento de dados pessoais, exercer direitos de acesso, correção, eliminação, oposição ou revogação de consentimento quando cabíveis. Para solicitações referentes a dados técnicos tratados pelo desenvolvedor, dúvidas sobre privacidade ou informações sobre terceiros, entre em contato pelo e-mail abaixo. Para escolhas de publicidade, utilize também a opção de preferências no aplicativo, quando disponibilizada, e as ferramentas do fornecedor. O atendimento não permite recuperar dados locais criptografados sem acesso ao seu dispositivo.
+
+
+Esta política poderá ser atualizada quando funções, fornecedores ou exigências legais mudarem. A data da última revisão aparecerá nesta página.
+
+
+
+## 13. Responsável pelo tratamento
+
+
+Responsável pelo aplicativo e contato para assuntos de privacidade: [moneyproapp@gmail.com](mailto:moneyproapp@gmail.com) (Anselmo Eller).
+
+
+
+
+
 ## Comunicados oficiais opcionais — Firebase Cloud Messaging
+
 
 Nas versões Android compatíveis, o Paz Financeira oferece comunicados gerais sobre atualizações, manutenção e novidades por meio do Firebase Cloud Messaging (FCM), do Google. O recurso começa desativado e só é habilitado quando você escolhe recebê-lo na Central de Notificações e concede a permissão necessária ao Android.
 
+
 Com sua autorização, o Firebase pode tratar um token técnico de registro e identificadores da instalação, o tópico associado ao idioma escolhido, endereço IP e dados técnicos de entrega e do dispositivo. Esses dados servem para encaminhar comunicados. O aplicativo não inclui saldos, despesas, PIN, conteúdo de notas, áudios ou backups nas mensagens enviadas ao FCM; o desenvolvedor não mantém um banco próprio de tokens dos usuários.
+
 
 O idioma da mensagem acompanha o idioma escolhido no aplicativo, não necessariamente o idioma do Android. Ao mudar o idioma, o app tenta cancelar a inscrição no tópico anterior e criar a nova inscrição. Se o celular estiver sem internet, alterações e cancelamentos podem ficar pendentes até a conexão voltar. A entrega não é garantida e o conteúdo poderá ser mostrado na tela bloqueada, conforme as configurações do aparelho.
 
+
 Você pode desativar os comunicados na Central de Notificações a qualquer momento. Essa escolha é independente dos lembretes locais de contas e tarefas e das autorizações opcionais de Analytics, Crashlytics, Performance Monitoring e anúncios. O Google processa dados técnicos conforme suas próprias políticas de privacidade. O recebimento não exige compra Pro.
 
-## Backup v4 e funcionalidades 1.3.0
 
-Na versão 1.3.0, os backups portáteis de dados mais recentes usam o formato v4, com proteção criptográfica e possibilidade de recuperação com o PIN original ou o código de recuperação compatível, conforme o arquivo. Backups legados continuam sujeitos às credenciais exigidas pelo formato com que foram criados: mudar o PIN não altera automaticamente um arquivo antigo. O backup automático Pro permanece local, em pasta escolhida pelo usuário, com sua chave de recuperação própria; arquivos de áudio podem exigir pacotes criptografados separados. Não há sincronização de registros financeiros com servidor do desenvolvedor.
+[Firebase Privacy and Security](https://firebase.google.com/support/privacy) · [Google Privacy Policy](https://policies.google.com/privacy)
 
-Recursos atuais: controle financeiro, previsões, salário e renda, gráficos e relatórios PDF, contas recorrentes, parcelas, tarefas, anotações com voz e OCR local, PIN de 8 a 16 dígitos, biometria, backup local criptografado e opções de acessibilidade visual. Comunicados oficiais são voluntários e dependem da versão compatível do aplicativo.
 
-## Baixe o Paz Financeira na Google Play
 
-Página oficial do aplicativo para Android. A instalação é feita pela Google Play. [Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app&hl=pt_BR).
-
-![QR Code — Google Play](assets/qr-play-pt.png)
+[Política de privacidade](https://anselmoeller.github.io/mymoney-privacidade/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
