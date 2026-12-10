@@ -202,3 +202,12 @@ Vous pouvez désactiver les communications à tout moment dans le Centre de noti
 
 
 [Politique de confidentialité](https://anselmoeller.github.io/mymoney-privacidade/fr/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
+
+<!-- PF-LOJAS-OFICIAIS-BEGIN -->
+
+## Téléchargez Paz Financeira dans les boutiques officielles
+
+- [Android — Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app)
+- [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
+
+<!-- PF-LOJAS-OFICIAIS-END -->

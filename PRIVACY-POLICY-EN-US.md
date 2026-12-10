@@ -167,3 +167,12 @@ You can opt out at any time in the Notification Center. This is separate from lo
 
 
 [Privacy policy](https://anselmoeller.github.io/mymoney-privacidade/en/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
+
+<!-- PF-LOJAS-OFICIAIS-BEGIN -->
+
+## Get Paz Financeira from the official stores
+
+- [Android — Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app)
+- [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
+
+<!-- PF-LOJAS-OFICIAIS-END -->

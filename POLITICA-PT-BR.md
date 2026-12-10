@@ -167,3 +167,12 @@ Você pode desativar os comunicados na Central de Notificações a qualquer mome
 
 
 [Política de privacidade](https://anselmoeller.github.io/mymoney-privacidade/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
+
+<!-- PF-LOJAS-OFICIAIS-BEGIN -->
+
+## Baixe o Paz Financeira nas lojas oficiais
+
+- [Android — Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app)
+- [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
+
+<!-- PF-LOJAS-OFICIAIS-END -->

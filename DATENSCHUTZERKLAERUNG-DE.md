@@ -206,3 +206,12 @@ Die lokale Verarbeitung dient den von Ihnen gewünschten Funktionen. Soweit eins
 Nach anwendbarem Recht, insbesondere DSGVO und gegebenenfalls brasilianischer LGPD, können Sie Auskunft, Berichtigung, Löschung, Datenübertragbarkeit, Widerspruch oder Widerruf einer Einwilligung verlangen. Für vom Entwickler kontrollierte Daten schreiben Sie an moneyproapp@gmail.com. Rein lokale Daten verwalten Sie in der App; bei Drittdaten wenden Sie sich auch an deren Anbieter.
 
 [Datenschutzerklärung](https://anselmoeller.github.io/mymoney-privacidade/de/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
+
+<!-- PF-LOJAS-OFICIAIS-BEGIN -->
+
+## Paz Financeira in den offiziellen Stores herunterladen
+
+- [Android — Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app)
+- [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
+
+<!-- PF-LOJAS-OFICIAIS-END -->

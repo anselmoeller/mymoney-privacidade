@@ -202,3 +202,12 @@ Anda dapat menonaktifkan pengumuman kapan saja melalui Pusat Notifikasi. Pilihan
 
 
 [Kebijakan privasi](https://anselmoeller.github.io/mymoney-privacidade/id/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
+
+<!-- PF-LOJAS-OFICIAIS-BEGIN -->
+
+## Unduh Paz Financeira dari toko resmi
+
+- [Android — Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app)
+- [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
+
+<!-- PF-LOJAS-OFICIAIS-END -->

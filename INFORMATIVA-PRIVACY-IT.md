@@ -202,3 +202,12 @@ Puoi disattivare gli avvisi in qualsiasi momento dal Centro notifiche. La scelta
 
 
 [Informativa sulla privacy](https://anselmoeller.github.io/mymoney-privacidade/it/) · [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
+
+<!-- PF-LOJAS-OFICIAIS-BEGIN -->
+
+## Scarica Paz Financeira dagli store ufficiali
+
+- [Android — Google Play](https://play.google.com/store/apps/details?id=com.anspro.mymoney.app)
+- [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
+
+<!-- PF-LOJAS-OFICIAIS-END -->
