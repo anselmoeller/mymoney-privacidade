@@ -211,3 +211,11 @@ Puoi disattivare gli avvisi in qualsiasi momento dal Centro notifiche. La scelta
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Informativa sulla privacy
+
+Versione di riferimento 2.5.0 — in preparazione. Verifica la versione disponibile in ciascuno store.
+
+Su Android, la dettatura delle note in tempo reale usa il servizio vocale del sistema, che può elaborare la voce online secondo il fornitore e le impostazioni. Nella versione 2.5.0, la registrazione rapida privilegia il riconoscimento locale; se non disponibile, puoi scegliere esplicitamente il servizio del sistema dopo un avviso sul possibile trattamento online. La trascrizione dei file registrati compatibili resta locale. Su Windows il riconoscimento integrato usa un motore locale compatibile. La disponibilità dipende da microfono, permessi, lingua e modelli installati. Il trasferimento delle registrazioni in rete locale è separato e facoltativo, solo se abilitato. I backup compatibili possono conservare preferenze e progressi di esplorazione; non trasferiscono PIN, licenza o credenziali di sincronizzazione.
+<!-- PF250:privacy END -->

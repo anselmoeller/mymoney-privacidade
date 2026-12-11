@@ -176,3 +176,11 @@ You can opt out at any time in the Notification Center. This is separate from lo
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Privacy policy
+
+Reference version 2.5.0 — in preparation. Check the version available in each store.
+
+On Android, live note dictation uses the system speech service, which may process speech online depending on the provider and settings. In version 2.5.0, Quick Entry prioritizes on-device recognition; if unavailable, users may explicitly choose the system service after a notice about possible online processing. Compatible recorded-file transcription remains local. On Windows, built-in recognition uses a compatible local engine. Availability depends on microphones, permissions, languages and installed models. Local-network audio transfer is separate and optional, only when enabled. Compatible backups may preserve preferences and feature exploration progress; they do not transfer PINs, licenses or sync credentials.
+<!-- PF250:privacy END -->

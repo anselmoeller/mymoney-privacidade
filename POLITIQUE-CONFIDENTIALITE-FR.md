@@ -211,3 +211,11 @@ Vous pouvez désactiver les communications à tout moment dans le Centre de noti
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Politique de confidentialité
+
+Version de référence 2.5.0 — en préparation. Vérifiez la version disponible dans chaque boutique.
+
+Sur Android, la dictée de notes en direct utilise le service vocal du système, qui peut traiter la voix en ligne selon le fournisseur et les réglages. Dans la version 2.5.0, la saisie rapide privilégie la reconnaissance locale ; si elle est indisponible, vous pouvez choisir explicitement le service du système après un avertissement sur le traitement en ligne possible. La transcription de fichiers enregistrés compatibles reste locale. Sur Windows, la reconnaissance intégrée utilise un moteur local compatible. La disponibilité dépend du microphone, des autorisations, de la langue et des modèles installés. Le transfert des enregistrements sur le réseau local est distinct et facultatif, uniquement si activé. Les sauvegardes compatibles peuvent conserver les préférences et la progression de découverte ; elles ne transfèrent ni PIN, ni licence, ni identifiants de synchronisation.
+<!-- PF250:privacy END -->

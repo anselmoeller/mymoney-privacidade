@@ -176,3 +176,11 @@ Você pode desativar os comunicados na Central de Notificações a qualquer mome
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Política de privacidade
+
+Versão de referência 2.5.0 — em preparação. Confira a versão disponível em cada loja.
+
+No Android, o ditado ao vivo de anotações usa o serviço de voz do sistema, que pode processar a fala pela internet, conforme o fornecedor e as configurações. Na versão 2.5.0, o Registro rápido prioriza o reconhecimento local; se indisponível, o usuário pode escolher expressamente o serviço do sistema após um aviso sobre possível processamento online. A transcrição de arquivos gravados continua local quando compatível. No Windows, o reconhecimento integrado usa o motor local compatível. A disponibilidade depende do microfone, permissões, idioma e modelos instalados. A transferência de gravações pela rede local é separada e opcional, somente quando habilitada. Os backups compatíveis podem preservar preferências e progresso de exploração; não transportam PIN, licença ou credenciais de sincronização.
+<!-- PF250:privacy END -->

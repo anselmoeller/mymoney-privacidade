@@ -211,3 +211,11 @@ Anda dapat menonaktifkan pengumuman kapan saja melalui Pusat Notifikasi. Pilihan
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Kebijakan privasi
+
+Versi acuan 2.5.0 — dalam persiapan. Periksa versi yang tersedia di setiap toko.
+
+Di Android, dikte catatan langsung menggunakan layanan suara sistem, yang dapat memproses suara melalui internet bergantung pada penyedia dan pengaturan. Pada versi 2.5.0, Pencatatan Cepat mengutamakan pengenalan lokal; jika tidak tersedia, pengguna dapat memilih layanan sistem secara tegas setelah pemberitahuan tentang kemungkinan pemrosesan online. Transkripsi berkas rekaman yang kompatibel tetap lokal. Di Windows, pengenalan bawaan memakai mesin lokal yang kompatibel. Ketersediaan bergantung pada mikrofon, izin, bahasa, dan model yang terpasang. Transfer rekaman melalui jaringan lokal terpisah dan opsional, hanya jika diaktifkan. Cadangan yang kompatibel dapat menyimpan preferensi dan kemajuan eksplorasi, tetapi tidak memindahkan PIN, lisensi, atau kredensial sinkronisasi.
+<!-- PF250:privacy END -->

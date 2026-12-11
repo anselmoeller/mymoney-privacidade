@@ -184,3 +184,11 @@ Según la normativa aplicable, incluida la LGPD brasileña y el RGPD europeo cua
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Política de privacidad
+
+Versión de referencia 2.5.0 — en preparación. Consulta la versión disponible en cada tienda.
+
+En Android, el dictado de notas en directo utiliza el servicio de voz del sistema, que puede procesar la voz por internet según el proveedor y la configuración. En la versión 2.5.0, el Registro rápido prioriza el reconocimiento local; si no está disponible, el usuario puede elegir expresamente el servicio del sistema tras un aviso sobre el posible procesamiento en línea. La transcripción de archivos grabados compatibles sigue siendo local. En Windows, el reconocimiento integrado usa el motor local compatible. Depende del micrófono, permisos, idioma y modelos instalados. La transferencia de grabaciones por red local es independiente y opcional, solo si se activa. Las copias compatibles pueden guardar preferencias y progreso de exploración; no transfieren PIN, licencia ni credenciales de sincronización.
+<!-- PF250:privacy END -->

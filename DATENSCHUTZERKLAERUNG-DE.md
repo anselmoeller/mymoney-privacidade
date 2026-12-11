@@ -215,3 +215,11 @@ Nach anwendbarem Recht, insbesondere DSGVO und gegebenenfalls brasilianischer LG
 - [Windows — Microsoft Store](https://apps.microsoft.com/detail/9N6FN4RZTFW4)
 
 <!-- PF-LOJAS-OFICIAIS-END -->
+
+<!-- PF250:privacy BEGIN -->
+## 2.5.0 · Datenschutzerklärung
+
+Referenzversion 2.5.0 — in Vorbereitung. Prüfen Sie die verfügbare Version im jeweiligen Store.
+
+Unter Android nutzt das Live-Notizdiktat den Sprachdienst des Systems, der je nach Anbieter und Einstellungen Sprache online verarbeiten kann. In Version 2.5.0 bevorzugt die Schnellerfassung lokale Erkennung; ist sie nicht verfügbar, kann nach einem Hinweis auf mögliche Online-Verarbeitung ausdrücklich der Systemdienst gewählt werden. Die Transkription kompatibler Aufnahmedateien bleibt lokal. Unter Windows nutzt die integrierte Erkennung eine kompatible lokale Engine. Die Verfügbarkeit hängt von Mikrofon, Berechtigungen, Sprache und installierten Modellen ab. Audioübertragung im lokalen Netz ist getrennt und optional, nur bei Aktivierung. Kompatible Sicherungen können Einstellungen und Erkundungsfortschritt enthalten, jedoch keine PIN, Lizenz oder Sync-Zugangsdaten.
+<!-- PF250:privacy END -->
