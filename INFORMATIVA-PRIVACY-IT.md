@@ -1,4 +1,4 @@
-# Informativa sulla privacy — Paz Financeira 2.0.0
+# Informativa sulla privacy — Paz Financeira 2.5.0
 
 Revisione: 10 dicembre 2026
 
@@ -21,7 +21,7 @@ Nella versione Android ufficiale, Analytics, Crashlytics, Performance Monitoring
 ## 1. Applicazione e finalità
 
 
-Questa informativa riguarda Serenità Finanziaria (precedentemente MyMoney, MeuDinheiro e MiDinero), sviluppata da Anselmo Eller, identificativo Android com.anspro.mymoney.app, versione 2.0.0. L’app consente di organizzare spese, entrate, note, registrazioni vocali, attività, diario e obiettivi di risparmio. Non è una banca, un intermediario finanziario né un servizio di pagamento.
+Questa informativa riguarda Serenità Finanziaria (precedentemente MyMoney, MeuDinheiro e MiDinero), sviluppata da Anselmo Eller, identificativo Android com.anspro.mymoney.app, versione 2.5.0. L’app consente di organizzare spese, entrate, note, registrazioni vocali, attività, diario e obiettivi di risparmio. Non è una banca, un intermediario finanziario né un servizio di pagamento.
 
 
 I dati personali principali sono salvati localmente sul dispositivo. Non occorre creare un account online presso lo sviluppatore per inserirli o conservarli.
@@ -215,7 +215,11 @@ Puoi disattivare gli avvisi in qualsiasi momento dal Centro notifiche. La scelta
 <!-- PF250:privacy BEGIN -->
 ## 2.5.0 · Informativa sulla privacy
 
-Versione di riferimento 2.5.0 — in preparazione. Verifica la versione disponibile in ciascuno store.
+Versione di riferimento 2.5.0. Verifica la versione disponibile in ogni store.
 
 Su Android, la dettatura delle note in tempo reale usa il servizio vocale del sistema, che può elaborare la voce online secondo il fornitore e le impostazioni. Nella versione 2.5.0, la registrazione rapida privilegia il riconoscimento locale; se non disponibile, puoi scegliere esplicitamente il servizio del sistema dopo un avviso sul possibile trattamento online. La trascrizione dei file registrati compatibili resta locale. Su Windows il riconoscimento integrato usa un motore locale compatibile. La disponibilità dipende da microfono, permessi, lingua e modelli installati. Il trasferimento delle registrazioni in rete locale è separato e facoltativo, solo se abilitato. I backup compatibili possono conservare preferenze e progressi di esplorazione; non trasferiscono PIN, licenza o credenziali di sincronizzazione.
 <!-- PF250:privacy END -->
+
+<!-- PFREF:BEGIN -->
+Versione di riferimento 2.5.0. Verifica la versione disponibile in ogni store.
+<!-- PFREF:END -->

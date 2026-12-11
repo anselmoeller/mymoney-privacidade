@@ -1,4 +1,4 @@
-# Política de privacidade — Paz Financeira 2.0.0
+# Política de privacidade — Paz Financeira 2.5.0
 
 Revisão: 10 de dezembro de 2026
 
@@ -21,7 +21,7 @@ Na edição oficial Android, Analytics, Crashlytics, Performance Monitoring e co
 ## 1. Aplicativo e finalidade
 
 
-Esta política se aplica ao aplicativo Paz Financeira (anteriormente MyMoney, MeuDinheiro e MiDinero), desenvolvido por Anselmo Eller, identificador Android com.anspro.mymoney.app, versão 2.0.0. A ferramenta organiza finanças pessoais, rendas, anotações, áudios, tarefas, diário e planejamento de poupança; não é banco, corretora nem realiza transações bancárias.
+Esta política se aplica ao aplicativo Paz Financeira (anteriormente MyMoney, MeuDinheiro e MiDinero), desenvolvido por Anselmo Eller, identificador Android com.anspro.mymoney.app, versão 2.5.0. A ferramenta organiza finanças pessoais, rendas, anotações, áudios, tarefas, diário e planejamento de poupança; não é banco, corretora nem realiza transações bancárias.
 
 
 O uso principal é local. Não é necessário criar uma conta online do desenvolvedor para armazenar seus registros.
@@ -180,7 +180,11 @@ Você pode desativar os comunicados na Central de Notificações a qualquer mome
 <!-- PF250:privacy BEGIN -->
 ## 2.5.0 · Política de privacidade
 
-Versão de referência 2.5.0 — em preparação. Confira a versão disponível em cada loja.
+Versão de referência 2.5.0. Confira a versão disponível em cada loja.
 
 No Android, o ditado ao vivo de anotações usa o serviço de voz do sistema, que pode processar a fala pela internet, conforme o fornecedor e as configurações. Na versão 2.5.0, o Registro rápido prioriza o reconhecimento local; se indisponível, o usuário pode escolher expressamente o serviço do sistema após um aviso sobre possível processamento online. A transcrição de arquivos gravados continua local quando compatível. No Windows, o reconhecimento integrado usa o motor local compatível. A disponibilidade depende do microfone, permissões, idioma e modelos instalados. A transferência de gravações pela rede local é separada e opcional, somente quando habilitada. Os backups compatíveis podem preservar preferências e progresso de exploração; não transportam PIN, licença ou credenciais de sincronização.
 <!-- PF250:privacy END -->
+
+<!-- PFREF:BEGIN -->
+Versão de referência 2.5.0. Confira a versão disponível em cada loja.
+<!-- PFREF:END -->

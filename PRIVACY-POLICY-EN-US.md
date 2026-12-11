@@ -1,4 +1,4 @@
-# Privacy policy — Paz Financeira 2.0.0
+# Privacy policy — Paz Financeira 2.5.0
 
 Revised December 10, 2026
 
@@ -21,7 +21,7 @@ In the official Android edition, Analytics, Crashlytics, Performance Monitoring 
 ## 1. App and purpose
 
 
-This policy applies to Financial Peace (previously known as MyMoney, MeuDinheiro and MiDinero), developed by Anselmo Eller, Android package com.anspro.mymoney.app, version 2.0.0. The app helps users organize personal expenses, income, notes, voice recordings, tasks, journals, and savings plans. It is not a bank, brokerage, or bank payment service.
+This policy applies to Financial Peace (previously known as MyMoney, MeuDinheiro and MiDinero), developed by Anselmo Eller, Android package com.anspro.mymoney.app, version 2.5.0. The app helps users organize personal expenses, income, notes, voice recordings, tasks, journals, and savings plans. It is not a bank, brokerage, or bank payment service.
 
 
 Core personal records are stored locally. No online developer account is required to create or store them.
@@ -180,7 +180,11 @@ You can opt out at any time in the Notification Center. This is separate from lo
 <!-- PF250:privacy BEGIN -->
 ## 2.5.0 · Privacy policy
 
-Reference version 2.5.0 — in preparation. Check the version available in each store.
+Reference version 2.5.0. Check the version available in each store.
 
 On Android, live note dictation uses the system speech service, which may process speech online depending on the provider and settings. In version 2.5.0, Quick Entry prioritizes on-device recognition; if unavailable, users may explicitly choose the system service after a notice about possible online processing. Compatible recorded-file transcription remains local. On Windows, built-in recognition uses a compatible local engine. Availability depends on microphones, permissions, languages and installed models. Local-network audio transfer is separate and optional, only when enabled. Compatible backups may preserve preferences and feature exploration progress; they do not transfer PINs, licenses or sync credentials.
 <!-- PF250:privacy END -->
+
+<!-- PFREF:BEGIN -->
+Reference version 2.5.0. Check the version available in each store.
+<!-- PFREF:END -->

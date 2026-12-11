@@ -1,4 +1,4 @@
-# Política de privacidad — Paz Financeira 2.0.0
+# Política de privacidad — Paz Financeira 2.5.0
 
 Revisión: 10 de diciembre de 2026
 
@@ -21,7 +21,7 @@ En Android oficial, Analytics, Crashlytics, Performance Monitoring y comunicados
 ## 1. Aplicación y finalidad
 
 
-Esta política se aplica a Paz Financiera (anteriormente MyMoney, MeuDinheiro y MiDinero), desarrollado por Anselmo Eller, identificador Android com.anspro.mymoney.app, versión 2.0.0. La aplicación ayuda a organizar gastos, ingresos, notas, grabaciones, tareas, diario y objetivos de ahorro. No es un banco ni realiza pagos bancarios.
+Esta política se aplica a Paz Financiera (anteriormente MyMoney, MeuDinheiro y MiDinero), desarrollado por Anselmo Eller, identificador Android com.anspro.mymoney.app, versión 2.5.0. La aplicación ayuda a organizar gastos, ingresos, notas, grabaciones, tareas, diario y objetivos de ahorro. No es un banco ni realiza pagos bancarios.
 
 
 Los registros principales se conservan localmente. No necesitas crear una cuenta en línea con el desarrollador para guardarlos.
@@ -188,7 +188,11 @@ Según la normativa aplicable, incluida la LGPD brasileña y el RGPD europeo cua
 <!-- PF250:privacy BEGIN -->
 ## 2.5.0 · Política de privacidad
 
-Versión de referencia 2.5.0 — en preparación. Consulta la versión disponible en cada tienda.
+Versión de referencia 2.5.0. Consulta la versión disponible en cada tienda.
 
 En Android, el dictado de notas en directo utiliza el servicio de voz del sistema, que puede procesar la voz por internet según el proveedor y la configuración. En la versión 2.5.0, el Registro rápido prioriza el reconocimiento local; si no está disponible, el usuario puede elegir expresamente el servicio del sistema tras un aviso sobre el posible procesamiento en línea. La transcripción de archivos grabados compatibles sigue siendo local. En Windows, el reconocimiento integrado usa el motor local compatible. Depende del micrófono, permisos, idioma y modelos instalados. La transferencia de grabaciones por red local es independiente y opcional, solo si se activa. Las copias compatibles pueden guardar preferencias y progreso de exploración; no transfieren PIN, licencia ni credenciales de sincronización.
 <!-- PF250:privacy END -->
+
+<!-- PFREF:BEGIN -->
+Versión de referencia 2.5.0. Consulta la versión disponible en cada tienda.
+<!-- PFREF:END -->

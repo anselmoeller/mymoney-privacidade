@@ -1,4 +1,4 @@
-# Datenschutzerklärung — Paz Financeira 2.0.0
+# Datenschutzerklärung — Paz Financeira 2.5.0
 
 Stand: 10. Dezember 2026
 
@@ -21,7 +21,7 @@ In der offiziellen Android-Version sind Analytics, Crashlytics, Performance Moni
 ## 1. App und Zweck
 
 
-Diese Datenschutzerklärung gilt für Finanzielle Ruhe (vormals MyMoney, MeuDinheiro und MiDinero), entwickelt von Anselmo Eller, Android-Paket com.anspro.mymoney.app, Version 2.0.0. Die App hilft bei der Organisation von Ausgaben, Einnahmen, Notizen, Sprachaufnahmen, Aufgaben, Tagebuch und Sparzielen. Sie ist weder eine Bank noch ein Wertpapier- oder Zahlungsdienst.
+Diese Datenschutzerklärung gilt für Finanzielle Ruhe (vormals MyMoney, MeuDinheiro und MiDinero), entwickelt von Anselmo Eller, Android-Paket com.anspro.mymoney.app, Version 2.5.0. Die App hilft bei der Organisation von Ausgaben, Einnahmen, Notizen, Sprachaufnahmen, Aufgaben, Tagebuch und Sparzielen. Sie ist weder eine Bank noch ein Wertpapier- oder Zahlungsdienst.
 
 
 Die wesentlichen persönlichen Einträge werden lokal gespeichert. Für deren Erstellung und Speicherung ist kein Online-Konto beim Entwickler erforderlich.
@@ -219,7 +219,11 @@ Nach anwendbarem Recht, insbesondere DSGVO und gegebenenfalls brasilianischer LG
 <!-- PF250:privacy BEGIN -->
 ## 2.5.0 · Datenschutzerklärung
 
-Referenzversion 2.5.0 — in Vorbereitung. Prüfen Sie die verfügbare Version im jeweiligen Store.
+Referenzversion 2.5.0. Prüfen Sie die verfügbare Version im jeweiligen Store.
 
 Unter Android nutzt das Live-Notizdiktat den Sprachdienst des Systems, der je nach Anbieter und Einstellungen Sprache online verarbeiten kann. In Version 2.5.0 bevorzugt die Schnellerfassung lokale Erkennung; ist sie nicht verfügbar, kann nach einem Hinweis auf mögliche Online-Verarbeitung ausdrücklich der Systemdienst gewählt werden. Die Transkription kompatibler Aufnahmedateien bleibt lokal. Unter Windows nutzt die integrierte Erkennung eine kompatible lokale Engine. Die Verfügbarkeit hängt von Mikrofon, Berechtigungen, Sprache und installierten Modellen ab. Audioübertragung im lokalen Netz ist getrennt und optional, nur bei Aktivierung. Kompatible Sicherungen können Einstellungen und Erkundungsfortschritt enthalten, jedoch keine PIN, Lizenz oder Sync-Zugangsdaten.
 <!-- PF250:privacy END -->
+
+<!-- PFREF:BEGIN -->
+Referenzversion 2.5.0. Prüfen Sie die verfügbare Version im jeweiligen Store.
+<!-- PFREF:END -->

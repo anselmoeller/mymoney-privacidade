@@ -1,4 +1,4 @@
-# Politique de confidentialité — Paz Financeira 2.0.0
+# Politique de confidentialité — Paz Financeira 2.5.0
 
 Révision : 10 décembre 2026
 
@@ -21,7 +21,7 @@ Sur Android officiel, Analytics, Crashlytics, Performance Monitoring et communic
 ## 1. Application et finalité
 
 
-Cette politique concerne Paix Financière (anciennement MyMoney, MeuDinheiro et MiDinero), développée par Anselmo Eller, identifiant Android com.anspro.mymoney.app, version 2.0.0. Elle permet de gérer dépenses, revenus, notes, enregistrements vocaux, tâches, journal et objectifs d’épargne. Elle ne constitue ni une banque, ni un courtier, ni un service de paiement bancaire.
+Cette politique concerne Paix Financière (anciennement MyMoney, MeuDinheiro et MiDinero), développée par Anselmo Eller, identifiant Android com.anspro.mymoney.app, version 2.5.0. Elle permet de gérer dépenses, revenus, notes, enregistrements vocaux, tâches, journal et objectifs d’épargne. Elle ne constitue ni une banque, ni un courtier, ni un service de paiement bancaire.
 
 
 Les données personnelles essentielles sont stockées sur l’appareil. Aucun compte en ligne auprès du développeur n’est nécessaire pour les créer ou les conserver.
@@ -215,7 +215,11 @@ Vous pouvez désactiver les communications à tout moment dans le Centre de noti
 <!-- PF250:privacy BEGIN -->
 ## 2.5.0 · Politique de confidentialité
 
-Version de référence 2.5.0 — en préparation. Vérifiez la version disponible dans chaque boutique.
+Version de référence 2.5.0. Vérifiez la version disponible dans chaque boutique.
 
 Sur Android, la dictée de notes en direct utilise le service vocal du système, qui peut traiter la voix en ligne selon le fournisseur et les réglages. Dans la version 2.5.0, la saisie rapide privilégie la reconnaissance locale ; si elle est indisponible, vous pouvez choisir explicitement le service du système après un avertissement sur le traitement en ligne possible. La transcription de fichiers enregistrés compatibles reste locale. Sur Windows, la reconnaissance intégrée utilise un moteur local compatible. La disponibilité dépend du microphone, des autorisations, de la langue et des modèles installés. Le transfert des enregistrements sur le réseau local est distinct et facultatif, uniquement si activé. Les sauvegardes compatibles peuvent conserver les préférences et la progression de découverte ; elles ne transfèrent ni PIN, ni licence, ni identifiants de synchronisation.
 <!-- PF250:privacy END -->
+
+<!-- PFREF:BEGIN -->
+Version de référence 2.5.0. Vérifiez la version disponible dans chaque boutique.
+<!-- PFREF:END -->
